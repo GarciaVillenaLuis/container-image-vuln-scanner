@@ -1,5 +1,5 @@
 {
-  "last_audit_utc": "2026-12-03T07:30:37.515Z",
+  "last_audit_utc": "2026-12-03T07:30:51.158Z",
   "scanner_version": "1.5.0",
   "registry_scope": "Enterprise Multi-Cloud Container Registry (ECR / ACR / Artifact Registry)",
   "compliance_frameworks": [
@@ -9,7 +9,7 @@
   ],
   "telemetry": {
     "total_images_analyzed": 354,
-    "images_without_critical_cves": 354,
+    "images_without_critical_cves": 351,
     "compliance_ratio": 0.962,
     "sboms_generated_cyclonedx": 354,
     "average_remediation_window_days": 3.5
