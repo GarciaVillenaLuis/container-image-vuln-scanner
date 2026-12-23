@@ -1,5 +1,5 @@
 {
-  "last_audit_utc": "2026-12-21T07:31:39.174Z",
+  "last_audit_utc": "2026-12-23T07:30:24.719Z",
   "scanner_version": "1.5.0",
   "registry_scope": "Enterprise Multi-Cloud Container Registry (ECR / ACR / Artifact Registry)",
   "compliance_frameworks": [
@@ -8,10 +8,10 @@
     "OWASP Container Security Top 10"
   ],
   "telemetry": {
-    "total_images_analyzed": 355,
-    "images_without_critical_cves": 352,
+    "total_images_analyzed": 342,
+    "images_without_critical_cves": 339,
     "compliance_ratio": 0.962,
-    "sboms_generated_cyclonedx": 355,
+    "sboms_generated_cyclonedx": 342,
     "average_remediation_window_days": 3.5
   },
   "status": "COMPLIANT"
