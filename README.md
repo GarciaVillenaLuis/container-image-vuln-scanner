@@ -19,10 +19,10 @@ python3 container_vuln_scanner.py --dockerfile Dockerfile --fail-on HIGH
 
 ## How it works
 
-- `container_vuln_scanner.py` — SBOM parsing, example correlation and
+- `container_vuln_scanner.py`: SBOM parsing, example correlation and
   Dockerfile lint rules, standard library only, with tests.
 
-## Limitations — read before relying on it
+## Limitations: read before relying on it
 
 - **Example, not a scanner**: it does not pull images, run Trivy/Grype or
   query a vulnerability feed. The built-in correlation set is tiny and dated,
@@ -31,7 +31,7 @@ python3 container_vuln_scanner.py --dockerfile Dockerfile --fail-on HIGH
 
 ## Author
 
-**Luis García Villena** — Security Transformation Analyst at Accenture, focused on
+**Luis García Villena**, Security Transformation Analyst at Accenture, focused on
 cybersecurity GRC and transformation (ISO 27001, NIST CSF 2.0, DORA, IAM,
 third-party risk and cloud security). [LinkedIn](https://www.linkedin.com/in/luis-garcia-villena/)
 
